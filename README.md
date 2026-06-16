@@ -5,7 +5,8 @@ Projeto Fullstack de um sistema de controle de gastos utilizando IA
 # Sistema Financeiro
 
 ## Frontend
-https://github.com/seuusuario/sistema-financeiro-frontend
+https://github.com/gabespinola/Sistema-de-controle-financeiro-front-end-
+
 
 ## Backend
-https://github.com/seuusuario/sistema-financeiro-backend
+https://github.com/gabespinola/Sistema-de-controle-financeiro-back-end
